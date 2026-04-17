@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Skull Tattoo's | Estudio de Tatuajes en Zaragoza</title>
+    <meta name="description" content="Estudio de tatuajes Black Skull en Zaragoza. Arte en tu piel. Valoración 5.0 estrellas. C. de Tomás Higuera, 2.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#dc2626',
+                            dark: '#0a0a0a',
+                            gray: '#171717',
+                            light: '#f5f5f5'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;700&display=swap');
+        body { background-color: #0a0a0a; color: #f5f5f5; }
+        .bg-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23171717' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        /* Ocultar scrollbar pero permitir scroll */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #dc2626; }
+    </style>
+</head>
+<body class="font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-brand-dark/95 backdrop-blur-sm border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#inicio" class="font-display font-bold text-2xl tracking-wider text-white uppercase flex items-center gap-2">
+                        <i class="fa-solid fa-skull text-brand-red"></i>
+                        Black Skull
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-gray-300 hover:text-brand-red transition-colors font-medium">Inicio</a>
+                    <a href="#estudio" class="text-gray-300 hover:text-brand-red transition-colors font-medium">El Estudio</a>
+                    <a href="#contacto" class="text-gray-300 hover:text-brand-red transition-colors font-medium">Contacto</a>
+                    <a href="#contacto" class="bg-brand-red hover:bg-red-700 text-white px-5 py-2 rounded-md font-medium transition-colors">Reserva tu cita</a>
+                </div>
+                <!-- Menú Móvil -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Contenido Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-gray border-b border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 rounded-md">Inicio</a>
+                <a href="#estudio" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 rounded-md">El Estudio</a>
+                <a href="#contacto" class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 rounded-md">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal Dinámico -->
+    <main class="flex-grow pt-20">
+
+        <!-- ==========================================
+             PÁGINA: INICIO
+             ========================================== -->
+        <div id="page-inicio" class="page-section">
+            <!-- Hero Section -->
+            <section class="relative h-[80vh] flex items-center justify-center">
+                <div class="absolute inset-0 w-full h-full">
+                    <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&q=80&w=2000" alt="Tattoo artist working" class="w-full h-full object-cover opacity-30" onerror="this.src='https://images.unsplash.com/photo-1560707854-fb9a10efa4ab?auto=format&fit=crop&q=80&w=2000'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent"></div>
+                </div>
+                <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+                    <h1 class="font-display text-5xl md:text-7xl font-bold mb-4 uppercase tracking-tight">Arte que perdura <br><span class="text-brand-red">en tu piel</span></h1>
+                    <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">Bienvenido a Black Skull Tattoo's. Diseños exclusivos, máxima higiene y los mejores profesionales en el corazón de Zaragoza.</p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <a href="#contacto" class="bg-brand-red hover:bg-red-700 text-white px-8 py-3 rounded-md font-bold text-lg transition-all transform hover:scale-105">Pide Presupuesto</a>
+                        <a href="#estudio" class="border border-white hover:bg-white hover:text-black text-white px-8 py-3 rounded-md font-bold text-lg transition-all">Conócenos</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reseñas y Trust Badge -->
+            <section class="bg-brand-gray py-12 border-y border-gray-800">
+                <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 text-center md:text-left">
+                    <div class="flex items-center gap-4">
+                        <div class="text-5xl font-display font-bold text-white">5,0</div>
+                        <div class="flex flex-col">
+                            <div class="flex text-yellow-500 text-xl">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-gray-400 text-sm">Basado en 28 reseñas de Google</span>
+                        </div>
+                    </div>
+                    <div class="hidden md:block w-px h-16 bg-gray-700"></div>
+                    <div class="flex items-center gap-3 text-lg text-gray-200">
+                        <i class="fa-solid fa-store text-brand-red text-2xl"></i>
+                        <span>Compra en tienda disponible</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Quick Info -->
+            <section id="estudio" class="py-20 bg-pattern">
+                <div class="max-w-7xl mx-auto px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&q=80&w=1000" alt="Interior del estudio de tatuajes" class="rounded-lg shadow-2xl border border-gray-800" onerror="this.src='https://images.unsplash.com/photo-1570144933938-164724c965fb?auto=format&fit=crop&q=80&w=1000'">
+                        </div>
+                        <div>
+                            <h2 class="font-display text-4xl font-bold mb-6 uppercase text-brand-red">El Estudio</h2>
+                            <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                                En <strong>Black Skull Tattoo's</strong> no solo hacemos tatuajes, creamos piezas de arte únicas adaptadas a tus ideas y anatomía. Nuestro estudio en Zaragoza cumple con todas las normativas sanitarias vigentes, garantizando un entorno seguro y estéril para cada cliente.
+                            </p>
+                            <ul class="space-y-4 text-gray-300">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-brand-red mt-1"></i>
+                                    <span>Material 100% desechable y esterilizado.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-brand-red mt-1"></i>
+                                    <span>Asesoramiento personalizado para tu diseño.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-brand-red mt-1"></i>
+                                    <span>Todos los estilos: Realismo, Tradicional, Neotradicional, Blackwork, Fine Line.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contacto y Ubicación -->
+            <section id="contacto" class="py-20 bg-brand-dark border-t border-gray-800">
+                <div class="max-w-7xl mx-auto px-4">
+                    <div class="text-center mb-12">
+                        <h2 class="font-display text-4xl font-bold mb-4 uppercase text-white">Dónde Estamos</h2>
+                        <p class="text-gray-400">Ven a visitarnos o contáctanos para tu próxima cita.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <!-- Info Card -->
+                        <div class="bg-brand-gray p-8 rounded-lg border border-gray-800 flex flex-col gap-6">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-dark p-3 rounded-full text-brand-red">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-lg mb-1">Dirección</h3>
+                                    <p class="text-gray-400">C. de Tomás Higuera, 2<br>50013 Zaragoza, España</p>
+                                    <a href="https://maps.google.com/?q=C.+de+Tomás+Higuera,+2,+50013+Zaragoza" target="_blank" class="text-brand-red text-sm hover:underline mt-2 inline-block">Cómo llegar <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                                </div>
+                            </div>
+                            
+                            <hr class="border-gray-800">
+
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-dark p-3 rounded-full text-brand-red">
+                                    <i class="fa-solid fa-phone text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-lg mb-1">Teléfono</h3>
+                                    <a href="tel:+34617838266" class="text-gray-400 hover:text-white text-xl">617 83 82 66</a>
+                                </div>
+                            </div>
+
+                            <hr class="border-gray-800">
+
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-dark p-3 rounded-full text-brand-red">
+                                    <i class="fa-solid fa-share-nodes text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-lg mb-1">Acciones Rápidas</h3>
+                                    <div class="flex flex-wrap gap-2 mt-2">
+                                        <button onclick="alert('Funcionalidad de guardado de contacto')" class="bg-gray-800 hover:bg-gray-700 px-3 py-1.5 rounded text-sm text-gray-300 transition"><i class="fa-regular fa-bookmark mr-1"></i> Guardar</button>
+                                        <a href="whatsapp://send?phone=34617838266" class="bg-gray-800 hover:bg-green-700 px-3 py-1.5 rounded text-sm text-gray-300 hover:text-white transition"><i class="fa-brands fa-whatsapp mr-1"></i> Enviar al móvil</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Placeholder Mapa -->
+                        <div class="lg:col-span-2 bg-gray-800 rounded-lg overflow-hidden border border-gray-700 h-[400px] lg:h-auto relative">
+                            <!-- Nota: Para producción real, insertar iframe de Google Maps aquí -->
+                            <div class="absolute inset-0 flex flex-col items-center justify-center text-gray-500 bg-brand-gray">
+                                <i class="fa-solid fa-map-location-dot text-6xl mb-4 text-gray-600"></i>
+                                <p class="text-lg font-medium">Mapa Interactivo</p>
+                                <p class="text-sm">C. de Tomás Higuera, 2, Zaragoza</p>
+                                <a href="https://maps.google.com/?q=C.+de+Tomás+Higuera,+2,+50013+Zaragoza" target="_blank" class="mt-4 bg-brand-red text-white px-6 py-2 rounded-md hover:bg-red-700 transition">Abrir en Google Maps</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==========================================
+             PÁGINA: AVISO LEGAL
+             ========================================== -->
+        <div id="page-aviso-legal" class="page-section hidden max-w-4xl mx-auto py-16 px-4 md:px-8 text-gray-300 leading-relaxed">
+            <h1 class="font-display text-4xl font-bold text-white mb-8 border-b border-gray-800 pb-4">Aviso Legal</h1>
+            
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. Datos Identificativos</h2>
+            <p class="mb-4">En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, a continuación se reflejan los siguientes datos:</p>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li><strong>Titular de la web:</strong> Black Skull Tattoo's (en adelante, EL TITULAR)</li>
+                <li><strong>Domicilio:</strong> C. de Tomás Higuera, 2, 50013 Zaragoza, España</li>
+                <li><strong>Teléfono:</strong> 617 83 82 66</li>
+                <li><strong>Actividad:</strong> Estudio de tatuajes y arte corporal</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Usuarios</h2>
+            <p class="mb-4">El acceso y/o uso de este portal atribuye la condición de USUARIO, que acepta, desde dicho acceso y/o uso, las Condiciones Generales de Uso aquí reflejadas. Las citadas Condiciones serán de aplicación independientemente de las Condiciones Generales de Contratación que en su caso resulten de obligado cumplimiento.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Uso del Portal</h2>
+            <p class="mb-4">La página web proporciona el acceso a multitud de informaciones, servicios, programas o datos (en adelante, "los contenidos") en Internet pertenecientes a EL TITULAR o a sus licenciantes a los que el USUARIO pueda tener acceso. El USUARIO asume la responsabilidad del uso del portal.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">4. Propiedad Intelectual e Industrial</h2>
+            <p class="mb-4">EL TITULAR por sí o como cesionaria, es titular de todos los derechos de propiedad intelectual e industrial de su página web, así como de los elementos contenidos en la misma (a título enunciativo, imágenes, sonido, audio, vídeo, software o textos; marcas o logotipos, combinaciones de colores, estructura y diseño, etc.), titularidad de EL TITULAR o bien de sus licenciantes.</p>
+            <p class="mb-4">Todos los derechos reservados. Cualquier uso no autorizado previamente por EL TITULAR, será considerado un incumplimiento grave de los derechos de propiedad intelectual o industrial del autor.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">5. Exclusión de Garantías y Responsabilidad</h2>
+            <p class="mb-4">EL TITULAR no se hace responsable, en ningún caso, de los daños y perjuicios de cualquier naturaleza que pudieran ocasionar, a título enunciativo: errores u omisiones en los contenidos, falta de disponibilidad del portal o la transmisión de virus o programas maliciosos o lesivos en los contenidos, a pesar de haber adoptado todas las medidas tecnológicas necesarias para evitarlo.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">6. Legislación Aplicable y Jurisdicción</h2>
+            <p class="mb-4">La relación entre EL TITULAR y el USUARIO se regirá por la normativa española vigente y cualquier controversia se someterá a los Juzgados y tribunales de la ciudad de Zaragoza.</p>
+        </div>
+
+        <!-- ==========================================
+             PÁGINA: POLÍTICA DE PRIVACIDAD
+             ========================================== -->
+        <div id="page-privacidad" class="page-section hidden max-w-4xl mx-auto py-16 px-4 md:px-8 text-gray-300 leading-relaxed">
+            <h1 class="font-display text-4xl font-bold text-white mb-8 border-b border-gray-800 pb-4">Política de Privacidad</h1>
+            
+            <p class="mb-6">El propósito de esta política de privacidad es informar a los usuarios sobre cómo recopilamos, utilizamos y protegemos sus datos personales, en cumplimiento con el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD) y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. Responsable del Tratamiento</h2>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li><strong>Identidad:</strong> Black Skull Tattoo's</li>
+                <li><strong>Dirección postal:</strong> C. de Tomás Higuera, 2, 50013 Zaragoza, España</li>
+                <li><strong>Teléfono:</strong> 617 83 82 66</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Finalidad del Tratamiento de Datos</h2>
+            <p class="mb-4">En Black Skull Tattoo's tratamos la información que nos facilitan las personas interesadas con los siguientes fines:</p>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li>Gestionar la solicitud de citas e información a través de los canales de contacto (teléfono, whatsapp, presencial).</li>
+                <li>Gestionar el servicio de tatuaje, incluyendo la elaboración de consentimientos informados exigidos por sanidad.</li>
+                <li>Facturación y contabilidad del servicio prestado.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Tiempo de Conservación</h2>
+            <p class="mb-4">Los datos personales proporcionados se conservarán mientras se mantenga la relación comercial, no se solicite su supresión por el interesado, y durante los años necesarios para cumplir con las obligaciones legales (ej. normativas sanitarias y fiscales).</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">4. Legitimación</h2>
+            <p class="mb-4">La base legal para el tratamiento de sus datos es la ejecución de un contrato o precontrato (prestación del servicio de tatuaje) y el cumplimiento de obligaciones legales. El tratamiento de datos de salud (necesario para el consentimiento informado del tatuaje) se realiza bajo el consentimiento explícito del cliente y normativas sanitarias vigentes.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">5. Destinatarios</h2>
+            <p class="mb-4">Los datos no se cederán a terceros salvo obligación legal (ej. autoridades sanitarias, administración tributaria).</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">6. Derechos del Usuario</h2>
+            <p class="mb-4">Cualquier persona tiene derecho a obtener confirmación sobre si estamos tratando datos personales que les conciernan, o no. Las personas interesadas tienen derecho a:</p>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li>Solicitar el acceso a los datos personales relativos al interesado.</li>
+                <li>Solicitar su rectificación o supresión.</li>
+                <li>Solicitar la limitación de su tratamiento.</li>
+                <li>Oponerse al tratamiento.</li>
+                <li>Solicitar la portabilidad de los datos.</li>
+            </ul>
+            <p class="mb-4">Para ejercer estos derechos, el usuario puede dirigirse presencialmente a nuestro estudio en C. de Tomás Higuera, 2, 50013 Zaragoza, aportando copia de su DNI.</p>
+        </div>
+
+        <!-- ==========================================
+             PÁGINA: POLÍTICA DE COOKIES
+             ========================================== -->
+        <div id="page-cookies" class="page-section hidden max-w-4xl mx-auto py-16 px-4 md:px-8 text-gray-300 leading-relaxed">
+            <h1 class="font-display text-4xl font-bold text-white mb-8 border-b border-gray-800 pb-4">Política de Cookies</h1>
+            
+            <p class="mb-6">En esta web recopilamos y utilizamos la información según indicamos en nuestra política de privacidad. Una de las formas en las que recopilamos información es a través del uso de la tecnología llamada "cookies". En Black Skull Tattoo's utilizamos cookies para varias cosas.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">¿Qué es una cookie?</h2>
+            <p class="mb-4">Una cookie es una pequeña cantidad de texto que se almacena en su navegador (como Chrome de Google o Safari de Apple) cuando navega por la mayoría de los sitios web.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">¿Qué cookies utiliza esta página web?</h2>
+            <p class="mb-4">Esta web utiliza las siguientes <strong>cookies propias</strong>:</p>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li><strong>Cookies técnicas:</strong> Son aquellas necesarias para la navegación y el buen funcionamiento de la página web. Permiten, por ejemplo, controlar el tráfico y la comunicación de datos o guardar sus preferencias de cookies. (Ej: <code>cookiesAccepted</code>).</li>
+            </ul>
+            
+            <p class="mb-4">Esta web utiliza las siguientes <strong>cookies de terceros</strong>:</p>
+            <ul class="list-disc pl-6 mb-6 space-y-2">
+                <li><strong>Análisis o Medición:</strong> Son aquellas que nos permiten cuantificar el número de usuarios y así realizar la medición y análisis estadístico de la utilización que hacen los usuarios del servicio ofertado (Ej. Google Analytics, si estuviera integrado).</li>
+                <li><strong>Redes sociales:</strong> Cada red social utiliza sus propias cookies para que usted pueda pinchar en botones del tipo "Me gusta" o "Compartir".</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">Aceptación o rechazo de Cookies</h2>
+            <p class="mb-4">En todo momento, y al menos, durante la instalación o actualización del navegador, el usuario tiene la posibilidad de aceptar o rechazar la instalación de cookies, o bien rechazar la instalación de un determinado tipo de cookies. Además, después de cada sesión puede eliminar todas o algunas de las cookies almacenadas.</p>
+
+            <h2 class="text-2xl font-bold text-white mt-8 mb-4">¿Cómo puedo gestionar y desactivar estas cookies?</h2>
+            <p class="mb-4">En el caso de no desear que el sitio web no instale ninguna cookie en su equipo, cabe la posibilidad de adaptar su navegador de modo que se le notifique antes de que se descargue ninguna cookie. Para ello puede consultar la ayuda de su navegador (Chrome, Edge, Firefox, Safari).</p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark border-t border-gray-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <a href="#inicio" class="font-display font-bold text-xl text-white uppercase flex items-center justify-center md:justify-start gap-2 mb-2">
+                    <i class="fa-solid fa-skull text-brand-red"></i>
+                    Black Skull Tattoo's
+                </a>
+                <p class="text-gray-500 text-sm">© <span id="current-year"></span> Todos los derechos reservados.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 text-sm text-gray-400">
+                <a href="#aviso-legal" class="hover:text-white transition">Aviso Legal</a>
+                <span class="hidden md:inline text-gray-700">|</span>
+                <a href="#privacidad" class="hover:text-white transition">Política de Privacidad</a>
+                <span class="hidden md:inline text-gray-700">|</span>
+                <a href="#cookies" class="hover:text-white transition">Política de Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Banner de Cookies (1ª Capa de Información) -->
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-gray-900 border-t border-gray-700 p-4 md:p-6 shadow-2xl z-[100] transform translate-y-full transition-transform duration-500">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-gray-300 text-sm flex-1">
+                <p><strong>Aviso de Cookies:</strong> Utilizamos cookies propias y de terceros para fines técnicos y analíticos, garantizando el correcto funcionamiento del sitio. Puedes aceptar todas las cookies pulsando "Aceptar", rechazarlas o configurar su uso. Para más información lee nuestra <a href="#cookies" class="text-brand-red hover:underline">Política de Cookies</a>.</p>
+            </div>
+            <div class="flex gap-3 flex-shrink-0 w-full md:w-auto justify-center">
+                <button onclick="handleCookies(false)" class="px-4 py-2 bg-gray-800 text-white rounded text-sm hover:bg-gray-700 transition w-full md:w-auto font-medium border border-gray-600">Rechazar</button>
+                <button onclick="handleCookies(true)" class="px-4 py-2 bg-brand-red text-white rounded text-sm hover:bg-red-700 transition w-full md:w-auto font-medium">Aceptar Todas</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Actualizar año del footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Lógica de Enrutamiento (SPA con hashes)
+        function handleRouting() {
+            const hash = window.location.hash || '#inicio';
+            const pageId = 'page-' + hash.substring(1);
+            
+            // Cerrar menú móvil si está abierto
+            document.getElementById('mobile-menu').classList.add('hidden');
+
+            const sections = document.querySelectorAll('.page-section');
+            let found = false;
+
+            sections.forEach(section => {
+                if (section.id === pageId) {
+                    section.classList.remove('hidden');
+                    // Pequeña animación de fade-in
+                    section.style.opacity = 0;
+                    setTimeout(() => section.style.opacity = 1, 50);
+                    section.style.transition = 'opacity 0.3s ease-in-out';
+                    found = true;
+                } else {
+                    section.classList.add('hidden');
+                }
+            });
+
+            // Fallback por si la ruta no existe
+            if (!found) {
+                document.getElementById('page-inicio').classList.remove('hidden');
+            }
+
+            // Scroll suave arriba, excepto si es ancla interna a contacto/estudio estando ya en inicio
+            if (!['#contacto', '#estudio'].includes(hash) || document.getElementById('page-inicio').classList.contains('hidden')) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Listeners para navegación
+        window.addEventListener('hashchange', handleRouting);
+        window.addEventListener('load', handleRouting);
+
+        // Menú Móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Lógica del Banner de Cookies
+        document.addEventListener('DOMContentLoaded', () => {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const hasConsent = localStorage.getItem('cookieConsent');
+
+            if (!hasConsent) {
+                // Mostrar banner tras un breve retardo
+                setTimeout(() => {
+                    cookieBanner.classList.remove('translate-y-full');
+                }, 1000);
+            }
+        });
+
+        function handleCookies(accepted) {
+            const cookieBanner = document.getElementById('cookie-banner');
+            localStorage.setItem('cookieConsent', accepted ? 'accepted' : 'rejected');
+            cookieBanner.classList.add('translate-y-full');
+        }
+    </script>
+</body>
+</html>
